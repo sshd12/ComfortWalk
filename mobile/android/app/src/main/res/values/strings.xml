@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ComfortWalk</string>
+    <string name="title_activity_main">ComfortWalk</string>
+    <string name="package_name">com.comfortwalk.navigation</string>
+    <string name="custom_url_scheme">com.comfortwalk.navigation</string>
+</resources>
