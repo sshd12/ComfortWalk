@@ -311,6 +311,12 @@ final class WalkStore: NSObject, ObservableObject, CLLocationManagerDelegate {
         selectedID = values.first { $0.id == desiredID }?.id ?? values[0].id
         routeVersion += 1
         if picking == nil && !debounce { move(.route) }
+        #if DEBUG && targetEnvironment(simulator)
+          if CommandLine.arguments.contains("-sampleWalk") && CommandLine.arguments.contains("-directions") {
+            loading = false
+            navigate()
+          }
+        #endif
       } catch {
         guard !Task.isCancelled else { return }
         routes = []

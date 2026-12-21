@@ -15,3 +15,9 @@ For locked-phone use, expand **Comfort route settings** before starting, enable 
 ### Native checks
 
 From the repository root run `bash scripts/test-swift.sh` for offline checks. Add `--live` to test the hosted service with sample San Francisco locations.
+
+## App Store preparation
+
+See [listing copy](AppStore/Listing.md) and the [release checklist](AppStore/Release.md). Store screenshots are grouped by device under AppStore. The [support site](https://sshd12.github.io/ComfortWalk/) and [privacy policy](https://sshd12.github.io/ComfortWalk/privacy.html) use the static files in Support. Publish changes to the root of the dedicated gh-pages branch. Changes on main alone do not deploy these pages.
+
+Run `bash scripts/check-apple-archive.sh /path/to/ComfortWalk.xcarchive` to check the embedded watch, version numbers, privacy manifest and location declarations. This check does not validate signing.

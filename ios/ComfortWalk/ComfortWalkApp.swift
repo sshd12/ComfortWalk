@@ -188,14 +188,14 @@ struct Guide: View {
         Picker("Guide", selection: $page) {
           Text("Overview").tag(0)
           Text("How it works").tag(1)
-          Text("Data").tag(2)
+          Text("About").tag(2)
         }.pickerStyle(.segmented)
         ScrollView {
           VStack(alignment: .leading, spacing: 20) {
             if page == 0 {
               entry(
                 "scope", "Pick your walk",
-                "Search for a place or tap the crosshair to choose it on the map. You can plan without sharing your location."
+                "Search for a place or tap the crosshair to choose it on the map. You can plan without GPS. Search terms and route endpoints go to online services."
               )
               entry(
                 "slider.horizontal.3", "Set your preferences",
@@ -221,6 +221,9 @@ struct Guide: View {
                   p.effort * 100, p.discount * 100, p.penalty)
               ).font(.subheadline.bold())
             } else {
+              Text("ComfortWalk helps you compare walking routes. The app uses GPS for directions. Lock screen alerts keep GPS active during your walk until arrival or End.")
+                .font(.subheadline)
+              Link("© OpenStreetMap contributors", destination: URL(string: "https://www.openstreetmap.org/copyright")!)
               entry(
                 "map", "Map and paths",
                 "Apple Maps displays routes calculated from OpenStreetMap contributors’ data. Search and address labels use Photon."
@@ -236,6 +239,11 @@ struct Guide: View {
             }
           }.frame(maxWidth: .infinity, alignment: .leading)
         }
+        HStack {
+          Link("Privacy policy", destination: URL(string: "https://sshd12.github.io/ComfortWalk/privacy.html")!)
+          Spacer()
+          Link("Help & support", destination: URL(string: "https://sshd12.github.io/ComfortWalk/")!)
+        }.font(.subheadline.weight(.medium))
         Button {
           store.showHelp = false
         } label: {
