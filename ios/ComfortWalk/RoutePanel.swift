@@ -17,7 +17,11 @@ struct RoutePanel: View {
   @GestureState private var dragging = false
   @State private var dragHeight: CGFloat?
   private let settle = Animation.interactiveSpring(response: 0.30, dampingFraction: 1)
-  @State private var settingsOpen = false
+  #if DEBUG && targetEnvironment(simulator)
+    @State private var settingsOpen = CommandLine.arguments.contains("-settings")
+  #else
+    @State private var settingsOpen = false
+  #endif
 
   var body: some View {
     if let route = store.selected {

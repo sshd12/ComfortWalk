@@ -28,6 +28,7 @@
     };
 
 /* Begin PBXBuildFile section */
+				AB1000000000000000000001 = {isa = PBXBuildFile; fileRef = AB1000000000000000000002; };
 				  AA0000000000000000000001 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchCue.swift; sourceTree = "<group>"; };
   AA0000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLink.swift; sourceTree = "<group>"; };
   AA000000000000000000000A = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchApp.swift; sourceTree = "<group>"; };
@@ -76,6 +77,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+				AB1000000000000000000002 = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		C00100000000000000000005 /* Directions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Directions.swift; sourceTree = "<group>"; };
 		C00100000000000000000004 /* RoutePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePanel.swift; sourceTree = "<group>"; };
 		C00100000000000000000003 /* WalkMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WalkMap.swift; sourceTree = "<group>"; };
@@ -130,6 +132,7 @@
 				C00100000000000000000000 /* ComfortWalkApp.swift */,
 				504EC30E1FED79650016851F /* Assets.xcassets */,
 				504EC3131FED79650016851F /* Info.plist */,
+				AB1000000000000000000002 /* PrivacyInfo.xcprivacy */,
 			);
 			path = ComfortWalk;
 			sourceTree = "<group>";
@@ -204,6 +207,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				504EC30F1FED79650016851F /* Assets.xcassets in Resources */,
+				AB1000000000000000000001 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
